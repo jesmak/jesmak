@@ -54,6 +54,7 @@ Things I've built for my own home and shared for anyone to use, many of them on 
 | [utility_cost_tracker](https://github.com/jesmak/utility_cost_tracker)                           | What electricity, water or gas costs, each item of the bill on its own |
 | [power-consumers-card](https://github.com/jesmak/power-consumers-card)                           | What is drawing power, by room, with each consumer's last 24 hours     |
 | [electricity-meter-card](https://github.com/jesmak/electricity-meter-card)                       | A meter's phases against the fuse, with voltage and the last hours     |
+| [climate-overview-card](https://github.com/jesmak/climate-overview-card)                         | Many rooms' temperature and humidity, with their last 24 hours         |
 | [updates-card](https://github.com/jesmak/updates-card)                                           | Update entities in groups                                              |
 | [wud_queue](https://github.com/jesmak/wud_queue)                                                 | Installs What's Up Docker's container updates one at a time            |
 | [wud-queue-card](https://github.com/jesmak/wud-queue-card)                                       | What's Up Docker's container updates, grouped by compose project       |
