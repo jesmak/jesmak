@@ -45,19 +45,20 @@ Things I've built for my own home and shared for anyone to use, many of them on 
 
 ### Around the house
 
-| Repo                                                                                             | What                                                                   |
-| ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------- |
-| [room-lights-card](https://github.com/jesmak/room-lights-card)                                   | A room's lights and scenes in one card                                 |
-| [mower-status-card](https://github.com/jesmak/mower-status-card)                                 | A robotic lawn mower's state, battery and progress                     |
-| [state-time-card](https://github.com/jesmak/state-time-card)                                     | How long an entity spent in each state, day by day                     |
-| [resmed_myair_sleep](https://github.com/jesmak/resmed_myair_sleep)                               | A ResMed CPAP's nights from myAir, every night kept                    |
-| [utility_cost_tracker](https://github.com/jesmak/utility_cost_tracker)                           | What electricity, water or gas costs, each item of the bill on its own |
-| [power-consumers-card](https://github.com/jesmak/power-consumers-card)                           | What is drawing power, by room, with each consumer's last 24 hours     |
-| [electricity-meter-card](https://github.com/jesmak/electricity-meter-card)                       | A meter's phases against the fuse, with voltage and the last hours     |
-| [climate-overview-card](https://github.com/jesmak/climate-overview-card)                         | Many rooms' temperature and humidity, with their last 24 hours         |
-| [updates-card](https://github.com/jesmak/updates-card)                                           | Update entities in groups                                              |
-| [wud_queue](https://github.com/jesmak/wud_queue)                                                 | Installs What's Up Docker's container updates one at a time            |
-| [wud-queue-card](https://github.com/jesmak/wud-queue-card)                                       | What's Up Docker's container updates, grouped by compose project       |
-| [github-repos-card](https://github.com/jesmak/github-repos-card)                                 | Versions, issues and pull requests of the repositories you follow      |
-| [steam-card-compact](https://github.com/jesmak/steam-card-compact)                               | What your Steam friends are playing                                    |
-| [roborock-s5-valetudo-voice-change](https://github.com/jesmak/roborock-s5-valetudo-voice-change) | A guide and scripts for changing the voice of a Roborock S5            |
+| Repo                                                                                             | What                                                                              |
+| ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
+| [room-lights-card](https://github.com/jesmak/room-lights-card)                                   | A room's lights and scenes in one card                                            |
+| [mower-status-card](https://github.com/jesmak/mower-status-card)                                 | A robotic lawn mower's state, battery and progress                                |
+| [state-time-card](https://github.com/jesmak/state-time-card)                                     | How long an entity spent in each state, day by day                                |
+| [resmed_myair_sleep](https://github.com/jesmak/resmed_myair_sleep)                               | A ResMed CPAP's nights from myAir, every night kept                               |
+| [utility_cost_tracker](https://github.com/jesmak/utility_cost_tracker)                           | What electricity, water or gas costs, each item of the bill on its own            |
+| [power-consumers-card](https://github.com/jesmak/power-consumers-card)                           | What is drawing power, by room, with each consumer's last 24 hours                |
+| [run_cycle_planner](https://github.com/jesmak/run_cycle_planner)                                 | When starting a dishwasher or a washing machine is cheapest, learnt from its runs |
+| [electricity-meter-card](https://github.com/jesmak/electricity-meter-card)                       | A meter's phases against the fuse, with voltage and the last hours                |
+| [climate-overview-card](https://github.com/jesmak/climate-overview-card)                         | Many rooms' temperature and humidity, with their last 24 hours                    |
+| [updates-card](https://github.com/jesmak/updates-card)                                           | Update entities in groups                                                         |
+| [wud_queue](https://github.com/jesmak/wud_queue)                                                 | Installs What's Up Docker's container updates one at a time                       |
+| [wud-queue-card](https://github.com/jesmak/wud-queue-card)                                       | What's Up Docker's container updates, grouped by compose project                  |
+| [github-repos-card](https://github.com/jesmak/github-repos-card)                                 | Versions, issues and pull requests of the repositories you follow                 |
+| [steam-card-compact](https://github.com/jesmak/steam-card-compact)                               | What your Steam friends are playing                                               |
+| [roborock-s5-valetudo-voice-change](https://github.com/jesmak/roborock-s5-valetudo-voice-change) | A guide and scripts for changing the voice of a Roborock S5                       |
