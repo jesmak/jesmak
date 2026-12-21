@@ -54,8 +54,15 @@ Things I've built for my own home and shared for anyone to use, many of them on 
 | [utility_cost_tracker](https://github.com/jesmak/utility_cost_tracker)                           | What electricity, water or gas costs, each item of the bill on its own            |
 | [power-consumers-card](https://github.com/jesmak/power-consumers-card)                           | What is drawing power, by room, with each consumer's last 24 hours                |
 | [run_cycle_planner](https://github.com/jesmak/run_cycle_planner)                                 | When starting a dishwasher or a washing machine is cheapest, learnt from its runs |
+| [ev_charge_planner](https://github.com/jesmak/ev_charge_planner)                                 | When an electric car charges, by price, by a program or as you say                |
 | [electricity-meter-card](https://github.com/jesmak/electricity-meter-card)                       | A meter's phases against the fuse, with voltage and the last hours                |
 | [climate-overview-card](https://github.com/jesmak/climate-overview-card)                         | Many rooms' temperature and humidity, with their last 24 hours                    |
+| [thermostat-control-card](https://github.com/jesmak/thermostat-control-card)                     | A heat pump or any other thermostat, with its fan and flaps drawn                 |
+| [panasonic_infrared](https://github.com/jesmak/panasonic_infrared)                               | Controls older Panasonic heat pumps through an infrared emitter                   |
+| [sensor-chart-card](https://github.com/jesmak/sensor-chart-card)                                 | Any sensors as lines over time, with limits and a forecast                        |
+| [rotating-card](https://github.com/jesmak/rotating-card)                                         | Cards shown one at a time in the same space                                       |
+| [hosts-overview-card](https://github.com/jesmak/hosts-overview-card)                             | The machines of a home network, with virtual machines under their host            |
+| [network-devices-card](https://github.com/jesmak/network-devices-card)                           | Which devices of a network answer, behind their gateways and wifi meshes          |
 | [updates-card](https://github.com/jesmak/updates-card)                                           | Update entities in groups                                                         |
 | [wud_queue](https://github.com/jesmak/wud_queue)                                                 | Installs What's Up Docker's container updates one at a time                       |
 | [wud-queue-card](https://github.com/jesmak/wud-queue-card)                                       | What's Up Docker's container updates, grouped by compose project                  |
