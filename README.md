@@ -56,6 +56,7 @@ Things I've built for my own home and shared for anyone to use, many of them on 
 | [run_cycle_planner](https://github.com/jesmak/run_cycle_planner)                                 | When starting a dishwasher or a washing machine is cheapest, learnt from its runs |
 | [ev_charge_planner](https://github.com/jesmak/ev_charge_planner)                                 | When an electric car charges, by price, by a program or as you say                |
 | [price_limit_control](https://github.com/jesmak/price_limit_control)                             | Turns devices off while electricity is expensive, and back on afterwards          |
+| [notification_light](https://github.com/jesmak/notification_light)                               | One light shared by everything that signals with it, by priority and with a queue |
 | [electricity-meter-card](https://github.com/jesmak/electricity-meter-card)                       | A meter's phases against the fuse, with voltage and the last hours                |
 | [climate-overview-card](https://github.com/jesmak/climate-overview-card)                         | Many rooms' temperature and humidity, with their last 24 hours                    |
 | [thermostat-control-card](https://github.com/jesmak/thermostat-control-card)                     | A heat pump or any other thermostat, with its fan and flaps drawn                 |
