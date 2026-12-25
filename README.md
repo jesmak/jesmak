@@ -49,6 +49,8 @@ Things I've built for my own home and shared for anyone to use, many of them on 
 | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
 | [room-lights-card](https://github.com/jesmak/room-lights-card)                                   | A room's lights and scenes in one card                                            |
 | [mower-status-card](https://github.com/jesmak/mower-status-card)                                 | A robotic lawn mower's state, battery and progress                                |
+| [doors-card](https://github.com/jesmak/doors-card)                                               | A home's doors and their locks, now and over the last 24 hours                    |
+| [camera-day-card](https://github.com/jesmak/camera-day-card)                                     | What Frigate's cameras saw during a day, as pictures and timelines                |
 | [state-time-card](https://github.com/jesmak/state-time-card)                                     | How long an entity spent in each state, day by day                                |
 | [resmed_myair_sleep](https://github.com/jesmak/resmed_myair_sleep)                               | A ResMed CPAP's nights from myAir, every night kept                               |
 | [utility_cost_tracker](https://github.com/jesmak/utility_cost_tracker)                           | What electricity, water or gas costs, each item of the bill on its own            |
