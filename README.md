@@ -21,6 +21,7 @@ Things I've built for my own home and shared for anyone to use, many of them on 
 | [fmi](https://github.com/jesmak/fmi)                                         | The Finnish Meteorological Institute's observations, forecasts and warnings |
 | [compact-rain-gauge-card](https://github.com/jesmak/compact-rain-gauge-card) | The day's rain as a filling drop                                            |
 | [compact-uv-index-card](https://github.com/jesmak/compact-uv-index-card)     | The UV index as a sun with a ray for each step                              |
+| [sun-and-moon-card](https://github.com/jesmak/sun-and-moon-card)             | Where the sun and the moon are now, and where they go today                 |
 | [aurora_finland](https://github.com/jesmak/aurora_finland)                   | Aurora visibility in Finland, from FMI's magnetometer stations              |
 | [thl](https://github.com/jesmak/thl)                                         | Weekly infectious disease numbers from THL                                  |
 | [euribor_rates](https://github.com/jesmak/euribor_rates)                     | The Euribor rates                                                           |
@@ -48,6 +49,8 @@ Things I've built for my own home and shared for anyone to use, many of them on 
 | Repo                                                                                             | What                                                                              |
 | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
 | [room-lights-card](https://github.com/jesmak/room-lights-card)                                   | A room's lights and scenes in one card                                            |
+| [people-cards](https://github.com/jesmak/people-cards)                                           | Where a home's people are, and the routes of their day on a map                   |
+| [vacuum-status-card](https://github.com/jesmak/vacuum-status-card)                               | A robot vacuum's state, map, rooms and settings                                   |
 | [mower-status-card](https://github.com/jesmak/mower-status-card)                                 | A robotic lawn mower's state, battery and progress                                |
 | [doors-card](https://github.com/jesmak/doors-card)                                               | A home's doors and their locks, now and over the last 24 hours                    |
 | [camera-day-card](https://github.com/jesmak/camera-day-card)                                     | What Frigate's cameras saw during a day, as pictures and timelines                |
